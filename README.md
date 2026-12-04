@@ -1,42 +1,41 @@
 # SE375 Project Example
-The purpose of this document is to provide an example readme file for an SE375 Final Project. This is a short introduction paragraph.
+This SE375 project focuses on applying statistical methods and experimental design to evaluate the performance of a Statapult. The Statapult is a mechanical launching device with several adjustable settings that influence the distance and accuracy of a projectile. Understanding how these settings interact is essential to achieving consistent results to hit a specified target. By applying statistical methods and experimental design, our team will develop a better understanding of the Statapult’s performance and its ability to consistently reach a specified target distance of 85 inches.
 \
 \
 ########################################################################################
 # Table of Contents
-1. #### Problem Definition :rocket:
-2. #### Project Goal :goal_net:
-3. #### Design
-4. #### Data Inspection
+1. #### Problem Definition ❓:
+2. #### Project Goal :trophy:
+3. #### Design 🖥️
+4. #### Data Inspection 🔎
 5. #### ANOVA
-6. #### ANOVA Analysis
-7. #### Regression
-8. #### Regression Analysis
-9. #### Assumptions Check
-10. #### Conclusion and Recommendation :checkered_flag:
+6. #### ANOVA Analysis 
+7. #### Regression 📈
+8. #### Regression Analysis 📈
+9. #### Assumptions Check ✔️
+10. #### Conclusion and Recommendation 🎊:
 \
 \
 ########################################################################################
 # Problem Definition
-For this project we are studying the effects of different factors on the Statapult. Our goal distance was... 
-and the experimental design we chose was... 
-because...
+The purpose of this experiment is to determine which statapult settings have the greatest effect on launch distance. These factors include the type of ball launched with it (dimpled, smooth, hallow), hook position, stop angle, arm angle, and tension pin. Our goal distance was an 85 inch target, and the experimental design we chose was full factorial. We chose this becasue we are shooting for a specific distance. The full factorial design allows us to gather more data, as well as more specific data on each of the factors we want to test. 
+
 \
-Here's an example Table. 
-##### Table 1. Factors and Low/High Settings
+
+##### Table 1. Factors and Low/High Settings 📊
 
 |            | Low  | High |
 |:-----------|:-----:|:----:|
-| **Stop**       | 1     | 4    |
-| **Tension**    | 4     | 3    |
-| **Hook**       | 4      | 2   |
+| **Stop**       | 4     | 1    |
+| **Tension**    | 3     | 1    |
+| **Hook**       | 4      | 1   |
 
 *Table 1 above represents the factors and their associated low and high settings on the statapult.*
 
 \
 \
 ########################################################################################
-# Project Goal
+# Project Goal 🏆
 yada yada yada
 \
 \
@@ -51,7 +50,7 @@ We should make a list now. The list looks like this
 \
 \
 #####################################################################################
-# Data Inspection :dark_sunglasses:
+# Data Inspection 🔎:
 In this section, I want to present the boxplot visualization that I have in my output folder which is a result of the R script.
 \
 #![Boxplots of treatments](output/treatment_boxplot.png "Boxplot of Treatments")
