@@ -1,7 +1,6 @@
 # SE375 Project: Red Group
 This SE375 project focuses on applying statistical methods and experimental design to evaluate the performance of a Statapult. The Statapult is a mechanical launching device with several adjustable settings that influence the distance and accuracy of a projectile. Understanding how these settings interact is essential to achieving consistent results to hit a specified target. By applying statistical methods and experimental design, our team will develop a better understanding of the Statapult’s performance and its ability to consistently reach a specified target distance of 85 inches.
-\
-\
+
 ########################################################################################
 # Table of Contents
 1. #### Problem Definition ❓
