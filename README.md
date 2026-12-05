@@ -5,7 +5,7 @@ This SE375 project focuses on applying statistical methods and experimental desi
 ########################################################################################
 # Table of Contents
 1. #### Problem Definition ❓
-2. #### Project Goal :trophy
+2. #### Project Goal 🏆 
 3. #### Design 🖥️
 4. #### Data Inspection 🔎
 5. #### ANOVA
