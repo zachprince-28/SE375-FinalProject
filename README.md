@@ -18,8 +18,7 @@ This SE375 project focuses on applying statistical methods and experimental desi
 ########################################################################################
 # Problem Definition
 The purpose of this experiment is to determine which statapult settings have the greatest effect on launch distance. These factors include the type of ball launched with it (dimpled, smooth, hallow), hook position, stop angle, arm angle, and tension pin. Our goal distance was an 85 inch target, and the experimental design we chose was full factorial. We chose this becasue we are shooting for a specific distance. The full factorial design allows us to gather more data, as well as more specific data on each of the factors we want to test. 
-\
-\
+
 
 ##### Table 1. Factors and Low/High Settings 📊
 
