@@ -24,8 +24,8 @@ The purpose of this experiment is to determine which statapult settings have the
 
 |            | Low  | High |
 |:-----------|:-----:|:----:|
-| **Stop**       | 4     | 1    |
-| **Tension**    | 3     | 1    |
+| **Stop**       | 4     | 3    |
+| **Tension**    | 2     | 1    |
 | **Hook**       | 4      | 1   |
 
 *Table 1 above represents the factors and their associated low and high settings on the statapult.*
@@ -34,17 +34,26 @@ The purpose of this experiment is to determine which statapult settings have the
 \
 ########################################################################################
 # Project Goal 🏆
-yada yada yada
+The goal of this project is to identify a combination of Statapult settings that consistently launches a projectile 85 inches. Our team aims to determine which factors have statistically significant effects on launch distance. Using the results we gather, our team will provide a recommendation to the analyst on how to configure the Statapult to hit the specified target consistently. 
 \
 \
 ########################################################################################
 # Design
-We should make a list now. The list looks like this
-- Bullet 1
-  - sub bullet
-  - sub bullet
--  Bullet 2
+Our team conducted a full factorial experimental design to evaluate the effects of three factors at two different levels.
+- Experimental design: Full Factorial 
+  - Three independent factors 
+  - Two levels per factor
+  - Eight combinations
+  - Four observations per combination
+  - 32 total observations
+-  Response Variable:
+  - Launch distance (inches)
+- Independant Variables
+  - Stop position
+  - Tension pin position
+  - Hook position
 
+  The full factorial design allowed our team to evaluate the main effects of each factor, as well as the two-way and three-way interactions between factors. 
 \
 \
 #####################################################################################
