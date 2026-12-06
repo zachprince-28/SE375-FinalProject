@@ -39,11 +39,3 @@ View(exp_df)
 exp_df$obs <- c(103,119,115,138,120,139,132,153,95,126,108,130,108,108,162,160,93,114,114,129,96,143,152,151,103,123,116,135,115,128,132,158)
 exp_df$obs <- c()
 exp_df$obs <- c()
-
-#--analyze
-mod <- aov(obs ~ stop + tension + hook, data = exp_df)
-summary(mod)
-#this is a two way interaction effect test, to make it more 
-#interaction multiply by whatever you need
-mod <- aov(obs ~ stop + tension + +hook + stop*tension*hook, data = exp_df)
-summary(mod)
