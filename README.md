@@ -75,7 +75,9 @@ The purpose of the Analysis of Variance (ANOVA) is to determine which factors an
 #####################################################################################
 # ANOVA Analysis
 The ANOVA results indicate that all three main factors, stop position, tension pin position, and hook position, have a statistically significant effect on launch distance. Stop position had the greatest effect, with an F-value of 45.408, followed by tension pin position and hook position.
-![ANOVA Results](output/AnovaAnalysis.png)
+
+![ANOVA Results](output/Anova_output.png)
+
 The interaction between stop position and tension pin position was statistically significant, with a p-value of 0.017. This indicates that the effect of adjusting the stop position on launch distance is dependent on the tension pin setting.
 
 The remaining two-way interactions and the three-way interaction had p-values greater than 0.05. Therefore, our team failed to reject their respective null hypotheses.
@@ -85,12 +87,15 @@ The remaining two-way interactions and the three-way interaction had p-values gr
 #####################################################################################
 # Regression 📈
 Based on the ANOVA results, our team determined that all three main factors and the interaction between stop position and tension pin position should be considered when developing a reduced regression model.
-![Main Effects](output/MainEffectsPlot.webp)
+
+![Main Effects](output/Main_Effects_output.png)
+
 The main effects plot visually represents the relationship between each factor level and average launch distance. All three factors demonstrate a negative slope when transitioning from their high setting to their low setting. Stop position produced the greatest change in average launch distance, decreasing the distance by approximately 22 inches. 
 
 These findings support the ANOVA results, which identified stop position as the most influential factor. Since our target distance is 85 inches, adjusting the factors toward their low settings provides the greatest chance of our team hitting the specified target
 
-![Interactions](output/InteractionsPlot.webp)
+![Interactions](output/Interactions_plots_output.png)
+
 The interaction plots were used to visually evaluate how the relationship between one factor and launch distance changes depending on the setting of another factor.
 
 The stop position and tension pin interaction plot demonstrates noticeably nonparallel lines. This indicates that changing the stop position has a greater effect on launch distance when the tension pin is set to position 1 than when it is set to position 2.
@@ -99,7 +104,9 @@ The stop position and tension pin interaction plot demonstrates noticeably nonpa
 #####################################################################################
 # Assumptions Check ✔️
 To evaluate the validity of our statistical analysis, our team inspected the residual plots to determine whether the assumptions associated with the model were reasonably satisfied.
-![Residual Diagnostics](output/RegressionPlot.webp)
+
+![Residual Diagnostics](output/Regression_output.png)
+
 Residuals vs. Fitted: The residuals appear to be distributed around zero without a clear systematic pattern, supporting the appropriateness of the fitted model.
 
 Q-Q Residuals: The residuals generally follow the reference line, suggesting that the normality assumption is reasonably satisfied.
