@@ -53,7 +53,7 @@ Our team conducted a full factorial experimental design to evaluate the effects 
   - Tension pin position
   - Hook position
 
-  The full factorial design allowed our team to evaluate the main effects of each factor, as well as the two-way and three-way interactions between factors. 
+The full factorial design allowed our team to evaluate the main effects of each factor, as well as the two-way and three-way interactions between factors. 
 \
 \
 #####################################################################################
