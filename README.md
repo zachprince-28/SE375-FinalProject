@@ -122,6 +122,7 @@ Using these results, our team decided to use the following configuration to hit 
 - Stop Position: 4
 - Tension Pin: 3
 - Hook Position: 4
+
 This combination allowed our team to successfully hit the 85-inch target consistently on launch day. Our team decided to use these settings because higher hole numbers (low factor settings) generally produced shorter average distances, so we adjusted the configuration toward higher hole numbers.
 
 
