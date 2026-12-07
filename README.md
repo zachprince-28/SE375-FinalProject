@@ -10,9 +10,8 @@ This SE375 project focuses on applying statistical methods and experimental desi
 5. #### ANOVA
 6. #### ANOVA Analysis 
 7. #### Regression 📈
-8. #### Regression Analysis 📈
-9. #### Assumptions Check ✔️
-10. #### Conclusion and Recommendation 🎊
+8. #### Assumptions Check ✔️
+9. #### Conclusion and Recommendation 🎊
 \
 \
 ########################################################################################
@@ -58,13 +57,70 @@ The full factorial design allowed our team to evaluate the main effects of each 
 \
 #####################################################################################
 # Data Inspection 🔎:
-In this section, I want to present the boxplot visualization that I have in my output folder which is a result of the R script.
-\
-#![Boxplots of treatments](output/treatment_boxplot.png "Boxplot of Treatments")
-*Figure 1 depicts the shot distances by treatment combination. The average of each combination is represented by the line in the center of the box. There are outliers in two of the combinations. 
+Before conducting statistical analysis, our team visually inspected the data using boxplots to evaluate the distribution, variability, and consistency of launch distances across each treatment combination.
+![Boxplot](output/treatment_boxplot.png)
+  *Figure 1 depicts the launch distances by treatment combination. The horizontal line within each box represents the median launch distance, while the box represents the middle 50% of observations.
 
+  
+The boxplots show noticeable differences in launch distance across the eight treatment combinations. The combination of Stop 3, Tension 1, and Hook 1 produced the greatest launch distances, while the combination of Stop 4, Tension 2, and Hook 3 produced the shortest launch distances. Although none of the tested combinations consistently achieved the 85-inch target, the 4-2-3 combination produced results closest to the desired distance.
 \
 \
 #####################################################################################
 # ANOVA
-The purpose of ANOVA is to... 
+The purpose of the Analysis of Variance (ANOVA) is to determine which factors and interactions have a statistically significant effect on launch distance. Our team conducted a three-factor ANOVA using a significance level of 0.05, corresponding to a 95% confidence level.
+\
+\
+#####################################################################################
+# ANOVA Analysis
+The ANOVA results indicate that all three main factors, stop position, tension pin position, and hook position, have a statistically significant effect on launch distance. Stop position had the greatest effect, with an F-value of 45.408, followed by tension pin position and hook position.
+![ANOVA Results](output/AnovaAnalysis.png)
+The interaction between stop position and tension pin position was statistically significant, with a p-value of 0.017. This indicates that the effect of adjusting the stop position on launch distance is dependent on the tension pin setting.
+
+The remaining two-way interactions and the three-way interaction had p-values greater than 0.05. Therefore, our team failed to reject their respective null hypotheses.
+
+\
+\
+#####################################################################################
+# Regression 📈
+Based on the ANOVA results, our team determined that all three main factors and the interaction between stop position and tension pin position should be considered when developing a reduced regression model.
+![Main Effects](output/MainEffectsPlot.webp)
+The main effects plot visually represents the relationship between each factor level and average launch distance. All three factors demonstrate a negative slope when transitioning from their high setting to their low setting. Stop position produced the greatest change in average launch distance, decreasing the distance by approximately 22 inches. 
+
+These findings support the ANOVA results, which identified stop position as the most influential factor. Since our target distance is 85 inches, adjusting the factors toward their low settings provides the greatest chance of our team hitting the specified target
+
+![Interactions](output/InteractionsPlot.webp)
+The interaction plots were used to visually evaluate how the relationship between one factor and launch distance changes depending on the setting of another factor.
+
+The stop position and tension pin interaction plot demonstrates noticeably nonparallel lines. This indicates that changing the stop position has a greater effect on launch distance when the tension pin is set to position 1 than when it is set to position 2.
+\
+\
+#####################################################################################
+# Assumptions Check ✔️
+To evaluate the validity of our statistical analysis, our team inspected the residual plots to determine whether the assumptions associated with the model were reasonably satisfied.
+![Residual Diagnostics](output/RegressionPlot.webp)
+Residuals vs. Fitted: The residuals appear to be distributed around zero without a clear systematic pattern, supporting the appropriateness of the fitted model.
+
+Q-Q Residuals: The residuals generally follow the reference line, suggesting that the normality assumption is reasonably satisfied.
+
+Scale-Location: The plot does not demonstrate a clear increasing or decreasing trend in residual variability, providing preliminary support for the constant variance assumption.
+
+Residuals vs. Factor Levels: The residuals do not demonstrate an obvious systematic pattern across the treatment combinations. However, observations 14 and 21 appear to have relatively large negative residuals and should be investigated.
+
+\
+\
+#####################################################################################
+# Conclusion and Recommendation 🎊
+By using a full factorial experimental design, ANOVA, and graphical analysis, our team identified the factors that have the greatest effect on Statapult launch distance. Stop position was determined to be the most influential factor, followed by tension pin position and hook position. Additionally, the interaction between stop position and tension pin position was found to be statistically significant.
+
+The treatment combination we were going to use produced a median launch distance of approximately 99 inches, making it the closest tested combination to the specified 85-inch target. However, our team was unable to consistently achieve the desired launch distance using the settings.
+  -Stop Position: 4
+  -Tension Pin: 2
+  -Hook Position: 3
+
+Using these results, our team decided to use the following configuration to hit the specified target:
+  -Stop Position: 4
+  -Tension Pin: 3
+  -Hook Position: 4
+This combination allowed our team to successfully hit the 85-inch target consistently on launch day. Our team decided to use these settings because higher hole numbers (low factor settings) generally produced shorter average distances, so we adjusted the configuration toward higher hole numbers.
+
+
