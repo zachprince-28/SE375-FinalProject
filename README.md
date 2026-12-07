@@ -114,14 +114,14 @@ Residuals vs. Factor Levels: The residuals do not demonstrate an obvious systema
 By using a full factorial experimental design, ANOVA, and graphical analysis, our team identified the factors that have the greatest effect on Statapult launch distance. Stop position was determined to be the most influential factor, followed by tension pin position and hook position. Additionally, the interaction between stop position and tension pin position was found to be statistically significant.
 
 The treatment combination we were going to use produced a median launch distance of approximately 99 inches, making it the closest tested combination to the specified 85-inch target. However, our team was unable to consistently achieve the desired launch distance using the settings.
-  -Stop Position: 4
-  -Tension Pin: 2
-  -Hook Position: 3
+- Stop Position: 4
+- Tension Pin: 2
+- Hook Position: 3
 
 Using these results, our team decided to use the following configuration to hit the specified target:
-  -Stop Position: 4
-  -Tension Pin: 3
-  -Hook Position: 4
+- Stop Position: 4
+- Tension Pin: 3
+- Hook Position: 4
 This combination allowed our team to successfully hit the 85-inch target consistently on launch day. Our team decided to use these settings because higher hole numbers (low factor settings) generally produced shorter average distances, so we adjusted the configuration toward higher hole numbers.
 
 
