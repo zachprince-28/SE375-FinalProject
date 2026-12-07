@@ -59,7 +59,8 @@ The full factorial design allowed our team to evaluate the main effects of each 
 # Data Inspection 🔎:
 Before conducting statistical analysis, our team visually inspected the data using boxplots to evaluate the distribution, variability, and consistency of launch distances across each treatment combination.
 ![Boxplot](output/treatment_boxplot.png)
-  *Figure 1 depicts the launch distances by treatment combination. The horizontal line within each box represents the median launch distance, while the box represents the middle 50% of observations.
+
+The box plot depicts the launch distances by treatment combination. The horizontal line within each box represents the median launch distance, while the box represents the middle 50% of observations.
 
   
 The boxplots show noticeable differences in launch distance across the eight treatment combinations. The combination of Stop 3, Tension 1, and Hook 1 produced the greatest launch distances, while the combination of Stop 4, Tension 2, and Hook 3 produced the shortest launch distances. Although none of the tested combinations consistently achieved the 85-inch target, the 4-2-3 combination produced results closest to the desired distance.
