@@ -58,7 +58,7 @@ The full factorial design allowed our team to evaluate the main effects of each 
 #####################################################################################
 # Data Inspection 🔎:
 Before conducting statistical analysis, our team visually inspected the data using boxplots to evaluate the distribution, variability, and consistency of launch distances across each treatment combination.
-![Boxplot](output/treatment_boxplot.png)
+output/Boxplot_output
 
 The box plot depicts the launch distances by treatment combination. The horizontal line within each box represents the median launch distance, while the box represents the middle 50% of observations.
 
